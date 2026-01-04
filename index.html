@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+        <h1>MY WEATHER</h1>
+        <div class="search-bar">
+            <input id="city-input" placeholder="Enter city..." />
+        </div>
+    </div>
+    <div class="tabs">
+      <div id="tab-today" class="tab active">Today</div>
+      <div id="tab-forecast" class="tab">5-day Forecast</div>
+    </div>
+
+    <div id="today-content" class="weather-section">
+      <div id="today-summary"></div>
+      <div id="today-hourly"></div>
+      <div id="nearby-cities"></div>
+    </div>
+
+    <div id="forecast-content" class="weather-section hidden">
+      <div id="daily-forecast"></div>
+      <div id="forecast-hourly"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
